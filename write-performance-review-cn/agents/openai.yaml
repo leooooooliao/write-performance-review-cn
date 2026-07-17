@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文绩效产出助手"
+  short_description: "用语音采集事实、确认框架并生成结果导向的中文绩效总结"
+  default_prompt: "使用 $write-performance-review-cn，引导我通过语音讲述半年产出，先确认框架，再生成绩效总结。"
